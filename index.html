@@ -3,15 +3,52 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Yooku — Policies, Renewals & Commissions in One Place</title>
+  <title>Yooku — Insurance Broker Software for Ghana | Renewals & Commissions</title>
 
   <!-- Favicon -->
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
 
   <!-- SEO -->
-  <meta name="description" content="Yooku is the all-in-one broker management platform built for Ghana and Africa. Automate renewals, track commissions, and grow your book — starting at GHS 290/month." />
+  <meta name="description" content="Yooku is insurance broker management software built for Ghana and Africa. Automate renewals, track commissions owed by each insurer, and grow your book — starting at GHS 290/month." />
   <link rel="canonical" href="https://yooku.africa/" />
+
+  <!-- Structured data for search engines and AI assistants -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://yooku.africa/#org",
+        "name": "Yooku",
+        "url": "https://yooku.africa/",
+        "logo": "https://yooku.africa/favicon.svg",
+        "email": "yooku@yooku.africa",
+        "address": { "@type": "PostalAddress", "addressLocality": "Accra", "addressCountry": "GH" },
+        "areaServed": "GH",
+        "parentOrganization": { "@type": "Organization", "name": "YookuData" }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "Yooku",
+        "url": "https://yooku.africa/",
+        "applicationCategory": "BusinessApplication",
+        "applicationSubCategory": "Insurance broker management software",
+        "operatingSystem": "Web (PWA)",
+        "description": "Insurance broker management software for Ghana and Africa: policy management, renewal alerts by SMS and email, commission tracking aged against each insurer's payment terms, production reports, claims, branches and a client share portal.",
+        "areaServed": "GH",
+        "publisher": { "@id": "https://yooku.africa/#org" },
+        "offers": [
+          { "@type": "Offer", "name": "Solo", "price": "2900", "priceCurrency": "GHS",
+            "priceSpecification": { "@type": "UnitPriceSpecification", "price": "2900", "priceCurrency": "GHS", "unitCode": "ANN" } },
+          { "@type": "Offer", "name": "Broker", "price": "7200", "priceCurrency": "GHS",
+            "priceSpecification": { "@type": "UnitPriceSpecification", "price": "7200", "priceCurrency": "GHS", "unitCode": "ANN" } }
+        ]
+      }
+    ]
+  }
+  </script>
 
   <!-- Open Graph (Facebook, WhatsApp, LinkedIn) -->
   <meta property="og:type"        content="website" />
@@ -1324,7 +1361,7 @@
       </div>
       <h1>Manage every policy.<br><em>Grow your book.</em><br>Never miss a renewal.</h1>
       <p class="hero-sub">
-        Yooku is the all-in-one broker management platform purpose-built for Ghana and Africa — with AI-powered insights, automated renewal tracking, commissions management, and one-tap WhatsApp reminders sent from your own number.
+        Yooku is the all-in-one insurance broker management platform purpose-built for Ghana and Africa — with AI-powered insights, automated renewal tracking, commissions management, and one-tap WhatsApp reminders sent from your own number.
       </p>
       <div class="hero-actions">
         <a href="https://wa.me/233242123801?text=Hi%20Yooku%2C%20I%27d%20like%20to%20book%20a%20demo%20for%20my%20brokerage." class="btn-primary" target="_blank" rel="noopener">Book a demo</a>
@@ -1439,8 +1476,8 @@
         <span class="stat-label">Policies under management</span>
       </div>
       <div class="stat-item">
-        <span class="stat-number">Live</span>
-        <span class="stat-label">Brokerages</span>
+        <span class="stat-number">24h</span>
+        <span class="stat-label">Setup to live</span>
       </div>
       <div class="stat-item">
         <span class="stat-number">PWA</span>
